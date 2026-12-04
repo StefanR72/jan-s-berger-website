@@ -24,6 +24,7 @@ const bookData = {
     releaseDate: '2026-12-01',
     releaseLabel: '1. Dezember 2026',
     sample: 'leseproben/wasser.html',
+    amazon: 'https://amzn.eu/d/0jdN4kR9',
     subtitle: 'Band 3 · Finale der Hua-Hin-Trilogie',
     description: 'Im letzten Band der Trilogie laufen die Fäden zusammen. Alte Geheimnisse warten auf ihre Auflösung und die Vergangenheit holt jene ein, die glaubten, ihr entkommen zu sein.'
   }
