@@ -12,6 +12,18 @@
   <link rel="stylesheet" href="style.css?v=20261116-mobile-fix"><link rel="stylesheet" href="regal-premium.css?v=20261115-2">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <script src="script.js?v=20261204-wasser" defer></script>
+<style>
+.reading-video{max-width:1100px;margin:0 auto;padding:72px 32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:48px;align-items:center}
+.reading-video h2{font:400 clamp(36px,5vw,56px)/1.12 Georgia,serif;margin:16px 0 24px;color:#f3f0e9}
+.reading-video p{line-height:1.8;color:#bdc0c8}.reading-video a{color:#edb19c;text-decoration:underline;text-underline-offset:3px}
+.reading-video .video-note{font-size:13px}.video-stage{width:100%;aspect-ratio:9/16;position:relative;background:#080b10;border:1px solid #70553c;overflow:hidden}
+.video-poster{display:block;width:100%;height:100%;object-fit:contain;opacity:.72}
+.video-load{position:absolute;inset:auto 16px 24px;min-height:64px;padding:14px;background:#d4ab6c;color:#17140e;border:1px solid #f2ce8d;font-weight:750;line-height:1.5}
+.video-load span{display:block;font-size:26px}.video-stage iframe{display:block;width:100%;height:100%;border:0}
+.video-stop{margin-top:12px;min-height:44px;background:transparent;color:#edb19c;border:1px solid #806345;padding:10px 16px}
+.reading-video [hidden]{display:none!important}
+@media(max-width:700px){.reading-video{grid-template-columns:minmax(0,1fr);padding:48px 22px;gap:24px}.video-panel{width:100%;max-width:340px;justify-self:center}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -85,6 +97,12 @@
         <div class="author-copy"><p class="section-kicker"><span>02</span> / HINTER DEN GESCHICHTEN</p><h2 id="author-title">Der Mann hinter<br>den <em>Geschichten.</em></h2><p>Jan S. Berger erzählt von Menschen, die durch einen einzigen Augenblick die Kontrolle über ihr Leben verlieren. Von Geheimnissen, falschen Entscheidungen und der Frage, wem man wirklich vertrauen kann.</p><p>Seine Hua-Hin-Trilogie verbindet die besondere Atmosphäre Thailands mit der Spannung eines Thrillers – vom ersten rätselhaften Fund bis zum großen Finale.</p><a class="text-arrow" href="#ausblick">WAS ALS NÄCHSTES KOMMT <span aria-hidden="true"><svg class="ui-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></div>
       </section>
       <section class="coming-section" id="ausblick" aria-labelledby="coming-title"><div class="section-wrap coming-content"><div><p class="section-kicker"><span>03</span> / NEUE GESCHICHTEN</p><h2 id="coming-title">Das Dunkel<br>hat noch <em>mehr vor.</em></h2><p>Zwei neue Psychothriller sind bereits als Kindle vorbestellbar. Weitere düstere Geschichten entstehen – und bekommen hier ihren Platz.</p></div><div class="coming-list"><a class="coming-item coming-cover-link" href="assets/was-du-verschwiegen-hast-cover.jpg" data-cover="was-du-verschwiegen-hast" aria-label="Cover ansehen: Was du verschwiegen hast"><span class="coming-number">01</span><span class="coming-details"><strong>Was du verschwiegen hast</strong><small>GEPLANT FÜR 2027/2028</small></span><span class="coming-cover-action"><span>Cover ansehen</span><svg class="ui-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a><a class="coming-item coming-preorder-link" href="https://amzn.eu/d/0bWxcoCD" target="_blank" rel="noopener noreferrer" aria-label="Kindle vorbestellen: Die Todesanzeige"><span class="coming-number">02</span><span class="coming-details"><strong>Die Todesanzeige</strong><small>KINDLE VORBESTELLBAR · 01.02.2027</small></span><span class="coming-cover-action"><span>Kindle vorbestellen</span><svg class="ui-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a><a class="coming-item coming-cover-link" href="assets/die-zweite-haut-cover.jpg" data-cover="die-zweite-haut" aria-label="Cover ansehen: Die zweite Haut"><span class="coming-number">03</span><span class="coming-details"><strong>Die zweite Haut</strong><small>GEPLANT FÜR 2027/2028</small></span><span class="coming-cover-action"><span>Cover ansehen</span><svg class="ui-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a><a class="coming-item coming-preorder-link" href="https://amzn.eu/d/0eSRwqB0" target="_blank" rel="noopener noreferrer" aria-label="Kindle vorbestellen: Der letzte Schnitt"><span class="coming-number">04</span><span class="coming-details"><strong>Der letzte Schnitt</strong><small>KINDLE VORBESTELLBAR · 31.12.2026</small></span><span class="coming-cover-action"><span>Kindle vorbestellen</span><svg class="ui-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a></div></div></section>
+<section class="reading-video" id="lesung-schnitt" aria-labelledby="lesung-title">
+<div><p class="section-kicker">DER LETZTE SCHNITT · VIDEOLESEPROBE</p><h2 id="lesung-title">90 Sekunden<br>aus dem Buch.</h2><p>Eine Szene aus „Der letzte Schnitt“, vorgelesen. Hör hinein und entdecke die Atmosphäre des Psychothrillers.</p>
+<p class="video-note" id="video-privacy">Erst mit „YouTube-Video laden &amp; starten“ willigst du ein, dass eine Verbindung zu YouTube/Google hergestellt wird. Dabei werden unter anderem deine IP-Adresse und Gerätedaten übermittelt; Daten können auch in den USA verarbeitet und Cookies oder ähnliche Technologien eingesetzt werden. Du kannst den Player jederzeit wieder entfernen. <a href="datenschutz.html#youtube-video">Mehr zum Datenschutz</a>.</p>
+<p><a href="https://www.youtube.com/shorts/oafhWV9dGE8" target="_blank" rel="noopener noreferrer">Alternativ direkt auf YouTube ansehen</a></p></div>
+<div class="video-panel"><div class="video-stage" id="schnitt-video-stage"><img class="video-poster" src="assets/der-letzte-schnitt-cover.jpg" alt="Buchcover Der letzte Schnitt" loading="lazy"><button class="video-load" id="schnitt-video-load" type="button" aria-describedby="video-privacy" hidden><span aria-hidden="true">▶</span>YouTube-Video laden &amp; starten</button></div><button class="video-stop" id="schnitt-video-stop" type="button" hidden>Video schließen und YouTube-Verbindung beenden</button><noscript><p class="video-note">Du kannst die Videoleseprobe über den YouTube-Link öffnen.</p></noscript></div>
+</section>
     </main>
     <footer class="footer"><div class="section-wrap"><div class="footer-main"><div><div class="footer-logo">JAN S. BERGER<span>.</span></div><p>Geschichten, die bleiben.<br>Auch wenn das Buch längst zu ist.</p></div><div class="footer-links"><a href="#start">NACH OBEN <svg class="ui-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"/></svg></a><a href="impressum.html">IMPRESSUM</a><a href="datenschutz.html">DATENSCHUTZ</a></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> JAN S. BERGER</span><span>THRILLER & ROMANE <i>✦</i> MADE FOR READERS</span></div></div></footer>
   </div>
@@ -95,5 +113,35 @@
     <figure class="cover-preview"><img id="cover-image" alt=""></figure>
     <a class="cover-original-link" id="cover-original" href="assets/was-du-verschwiegen-hast-cover.jpg">Cover in voller Größe öffnen <span aria-hidden="true"><svg class="ui-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
   </dialog>
+<script>
+(() => {
+  const stage = document.querySelector('#schnitt-video-stage');
+  const load = document.querySelector('#schnitt-video-load');
+  const stop = document.querySelector('#schnitt-video-stop');
+  const poster = stage.querySelector('img');
+  load.hidden = false;
+  load.addEventListener('click', () => {
+    if (stage.querySelector('iframe')) return;
+    const frame = document.createElement('iframe');
+    frame.title = 'Der letzte Schnitt – 90 Sekunden aus dem Buch, vorgelesen';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.allowFullscreen = true;
+    frame.src = 'https://www.youtube-nocookie.com/embed/oafhWV9dGE8?autoplay=1&playsinline=1';
+    poster.hidden = true;
+    load.hidden = true;
+    stage.append(frame);
+    stop.hidden = false;
+    frame.focus();
+  });
+  stop.addEventListener('click', () => {
+    stage.querySelector('iframe')?.remove();
+    poster.hidden = false;
+    load.hidden = false;
+    stop.hidden = true;
+    load.focus();
+  });
+})();
+</script>
 </body>
 </html>
