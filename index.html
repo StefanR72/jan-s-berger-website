@@ -19,7 +19,7 @@
 .reading-video .video-note{font-size:13px}.video-stage{width:100%;aspect-ratio:9/16;position:relative;background:#080b10;border:1px solid #70553c;overflow:hidden}
 .video-poster{display:block;width:100%;height:100%;object-fit:contain;opacity:.72}
 .video-load{position:absolute;inset:auto 16px 24px;min-height:64px;padding:14px;background:#d4ab6c;color:#17140e;border:1px solid #f2ce8d;font-weight:750;line-height:1.5}
-.video-load span{display:block;font-size:26px}.video-stage iframe{display:block;width:100%;height:100%;border:0}
+.video-load .video-play-icon{display:inline-block;vertical-align:middle;margin-inline-end:.45em;transform:translateY(-.06em)}.video-stage iframe{display:block;width:100%;height:100%;border:0}
 .video-stop{margin-top:12px;min-height:44px;background:transparent;color:#edb19c;border:1px solid #806345;padding:10px 16px}
 .reading-video [hidden]{display:none!important}
 @media(max-width:700px){.reading-video{grid-template-columns:minmax(0,1fr);padding:48px 22px;gap:24px}.video-panel{width:100%;max-width:340px;justify-self:center}}
@@ -124,7 +124,7 @@
       <h3 id="hua-reading-telefon">Das Telefon am Strand</h3>
       <div class="video-stage" data-hua-stage>
         <img class="video-poster" src="assets/band-1.webp" alt="Cover: Das Telefon am Strand" loading="lazy">
-        <button class="video-load" type="button" aria-label="YouTube-Video laden: Das Telefon am Strand" aria-describedby="hua-video-privacy" hidden><span aria-hidden="true">▶</span>YouTube-Video laden</button>
+        <button class="video-load" type="button" aria-label="YouTube-Video laden: Das Telefon am Strand" aria-describedby="hua-video-privacy" hidden><svg class="video-play-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg> YouTube-Video laden</button>
       </div>
       <button class="video-stop" type="button" hidden>Video schließen</button>
       <p class="hua-reading-links"><a href="https://www.youtube.com/shorts/YFmWSQvhYck" target="_blank" rel="noopener noreferrer" aria-label="Auf YouTube ansehen: Das Telefon am Strand">Auf YouTube ansehen</a><a href="leseproben/telefon.html" aria-label="Leseprobe lesen: Das Telefon am Strand">Leseprobe lesen</a></p>
@@ -134,7 +134,7 @@
       <h3 id="hua-reading-nachtzug">Nachtzug nach Bangkok</h3>
       <div class="video-stage" data-hua-stage>
         <img class="video-poster" src="assets/nachtzug-nach-bangkok-cover.jpg" alt="Cover: Nachtzug nach Bangkok" loading="lazy">
-        <button class="video-load" type="button" aria-label="YouTube-Video laden: Nachtzug nach Bangkok" aria-describedby="hua-video-privacy" hidden><span aria-hidden="true">▶</span>YouTube-Video laden</button>
+        <button class="video-load" type="button" aria-label="YouTube-Video laden: Nachtzug nach Bangkok" aria-describedby="hua-video-privacy" hidden><svg class="video-play-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg> YouTube-Video laden</button>
       </div>
       <button class="video-stop" type="button" hidden>Video schließen</button>
       <p class="hua-reading-links"><a href="https://www.youtube.com/shorts/Z-dddguTrUI" target="_blank" rel="noopener noreferrer" aria-label="Auf YouTube ansehen: Nachtzug nach Bangkok">Auf YouTube ansehen</a><a href="leseproben/nachtzug.html" aria-label="Leseprobe lesen: Nachtzug nach Bangkok">Leseprobe lesen</a></p>
@@ -144,7 +144,7 @@
       <h3 id="hua-reading-wasser">Das Haus hinter dem Wasser</h3>
       <div class="video-stage" data-hua-stage>
         <img class="video-poster" src="assets/band-3.webp" alt="Cover: Das Haus hinter dem Wasser" loading="lazy">
-        <button class="video-load" type="button" aria-label="YouTube-Video laden: Das Haus hinter dem Wasser" aria-describedby="hua-video-privacy" hidden><span aria-hidden="true">▶</span>YouTube-Video laden</button>
+        <button class="video-load" type="button" aria-label="YouTube-Video laden: Das Haus hinter dem Wasser" aria-describedby="hua-video-privacy" hidden><svg class="video-play-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg> YouTube-Video laden</button>
       </div>
       <button class="video-stop" type="button" hidden>Video schließen</button>
       <p class="hua-reading-links"><a href="https://www.youtube.com/shorts/VvY9SF9plQM" target="_blank" rel="noopener noreferrer" aria-label="Auf YouTube ansehen: Das Haus hinter dem Wasser">Auf YouTube ansehen</a><a href="leseproben/wasser.html" aria-label="Leseprobe lesen: Das Haus hinter dem Wasser">Leseprobe lesen</a></p>
@@ -155,7 +155,7 @@
 <div><p class="section-kicker">DER LETZTE SCHNITT · VIDEOLESEPROBE</p><h2 id="lesung-title">90 Sekunden<br>aus dem Buch.</h2><p>Eine Szene aus „Der letzte Schnitt“, vorgelesen. Hör hinein und entdecke die Atmosphäre des Psychothrillers.</p>
 <p class="video-note" id="video-privacy">Erst mit „YouTube-Video laden &amp; starten“ willigst du ein, dass eine Verbindung zu YouTube/Google hergestellt wird. Dabei werden unter anderem deine IP-Adresse und Gerätedaten übermittelt; Daten können auch in den USA verarbeitet und Cookies oder ähnliche Technologien eingesetzt werden. Du kannst den Player jederzeit wieder entfernen. <a href="datenschutz.html#youtube-video">Mehr zum Datenschutz</a>.</p>
 <p><a href="https://www.youtube.com/shorts/oafhWV9dGE8" target="_blank" rel="noopener noreferrer">Alternativ direkt auf YouTube ansehen</a></p></div>
-<div class="video-panel"><div class="video-stage" id="schnitt-video-stage"><img class="video-poster" src="assets/der-letzte-schnitt-cover.jpg" alt="Buchcover Der letzte Schnitt" loading="lazy"><button class="video-load" id="schnitt-video-load" type="button" aria-describedby="video-privacy" hidden><span aria-hidden="true">▶</span>YouTube-Video laden &amp; starten</button></div><button class="video-stop" id="schnitt-video-stop" type="button" hidden>Video schließen und YouTube-Verbindung beenden</button><noscript><p class="video-note">Du kannst die Videoleseprobe über den YouTube-Link öffnen.</p></noscript></div>
+<div class="video-panel"><div class="video-stage" id="schnitt-video-stage"><img class="video-poster" src="assets/der-letzte-schnitt-cover.jpg" alt="Buchcover Der letzte Schnitt" loading="lazy"><button class="video-load" id="schnitt-video-load" type="button" aria-describedby="video-privacy" hidden><svg class="video-play-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg> YouTube-Video laden &amp; starten</button></div><button class="video-stop" id="schnitt-video-stop" type="button" hidden>Video schließen und YouTube-Verbindung beenden</button><noscript><p class="video-note">Du kannst die Videoleseprobe über den YouTube-Link öffnen.</p></noscript></div>
 </section>
     </main>
     <footer class="footer"><div class="section-wrap"><div class="footer-main"><div><div class="footer-logo">JAN S. BERGER<span>.</span></div><p>Geschichten, die bleiben.<br>Auch wenn das Buch längst zu ist.</p></div><div class="footer-links"><a href="#start">NACH OBEN <svg class="ui-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"/></svg></a><a href="impressum.html">IMPRESSUM</a><a href="datenschutz.html">DATENSCHUTZ</a></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> JAN S. BERGER</span><span>THRILLER & ROMANE <i>✦</i> MADE FOR READERS</span></div></div></footer>
